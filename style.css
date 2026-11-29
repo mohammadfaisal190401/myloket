@@ -287,16 +287,8 @@ ul a span{
   color: #333;
 }
 
-.bulan-tahun{
-  font-weight: 400;
-}
 
-.dinten{
-  border-radius: 2px;
-  background: #888;
-  text-align: center;
-  color: white;
-}
+
 
 
 .confir-data-kosong{
@@ -452,4 +444,23 @@ details p{
 
 *{
    font-size: .97em !important;
+   --ukuran-tanggal: 7px;
+}
+
+.bulan-tahun{
+  font-weight: 400;
+
+
+  font-size: .81em !important;
+  line-height: var(--ukuran-tanggal) ;
+  margin-top: 5px;
+  /* font-weight: bold; */
+}
+
+.dinten{
+  border-radius: 2px;
+  background: #888;
+  text-align: center;
+  color: white;
+  line-height: var;
 }
