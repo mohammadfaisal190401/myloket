@@ -7,7 +7,7 @@ pointer
 	  border: none;
 	  background: transparent;
 	  outline: 0;
-
+   
 	  padding: 0;
 	  --text-color:#555;
 	}
@@ -447,4 +447,9 @@ details p{
 /* ikon aksi dalam satu baris */
 .aksi-icons {
   white-space: nowrap;
+}
+
+
+*{
+   font-size: .97em !important;
 }
