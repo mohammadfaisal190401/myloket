@@ -444,7 +444,7 @@ details p{
 
 *{
    font-size: .97em !important;
-   --ukuran-tanggal: 9.899px;
+   --ukuran-tanggal: 9.9px;
 }
 
 .bulan-tahun{
@@ -453,7 +453,7 @@ details p{
 
   font-size: .81em !important;
   line-height: var(--ukuran-tanggal) ;
-  margin-top: 5px;
+  margin-top: 1px;
   /* font-weight: bold; */
 }
 

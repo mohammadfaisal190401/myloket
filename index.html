@@ -1529,6 +1529,27 @@
         border-color: var(--surface);
         box-shadow: 0 0 0 2px var(--text);
       }
+
+      /* ===== TEMA: form tambah/edit data mengikuti warna aksen ===== */
+      html .layoting .caption {
+        background-color: var(--accent) !important;
+      }
+      html .layoting #submitBtn {
+        background-color: var(--accent-strong) !important;
+      }
+      html .layoting #submitBtn:hover {
+        background-color: var(--accent) !important;
+      }
+      html #jenis.red {
+        background-color: var(--accent-strong);
+        color: #fff;
+      }
+      html .layoting input:focus,
+      html .layoting select:focus,
+      html .layoting textarea:focus {
+        border-color: var(--accent);
+        outline-color: var(--accent);
+      }
     </style>
   </head>
   <body class="text-sm overflow-x-hidden">
