@@ -444,7 +444,7 @@ details p{
 
 *{
    font-size: .97em !important;
-   --ukuran-tanggal: 7px;
+   --ukuran-tanggal: 9.899px;
 }
 
 .bulan-tahun{
@@ -462,5 +462,5 @@ details p{
   background: #888;
   text-align: center;
   color: white;
-  line-height: var;
+  line-height: var(--ukuran-tanggal);
 }
